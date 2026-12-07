@@ -1,0 +1,13 @@
+name: enge-gem-env
+channels:
+  - conda-forge
+dependencies:
+  - cobra
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - numpy
+  - pandas
+  - python=3.11
+  - scipy
+  - swiglpk

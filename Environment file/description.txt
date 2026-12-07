@@ -1,0 +1,5 @@
+module load Anaconda3/2024.02-1
+eval "$(conda shell.bash hook)"
+
+base- conda activated 
+conda activate /data/gpfs/projects/punim2537/Enge_project/.conda/envs/enge-gem
